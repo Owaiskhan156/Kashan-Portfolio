@@ -10,7 +10,7 @@ import { createWhatsAppLink } from '@/lib/utils/whatsapp-utils';
  * Clean light theme with visible icons
  */
 export function ContactInfo() {
-  const phoneNumber = process.env.WHATSAPP_PHONE_NUMBER || '923001234567';
+  const phoneNumber = process.env.WHATSAPP_PHONE_NUMBER || '923376282557';
   
   const handleWhatsAppClick = () => {
     const message = "Hi Muhammad, I'm interested in your design services. Let's discuss my project!";
