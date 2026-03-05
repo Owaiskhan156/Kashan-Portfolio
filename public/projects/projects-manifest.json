@@ -1,0 +1,215 @@
+{
+  "generatedAt": "2026-02-22T18:44:07.306Z",
+  "totalProjects": 12,
+  "categories": {
+    "banners": 3,
+    "thumbnails": 6,
+    "posts": 3
+  },
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "YouTube Channel Banner",
+      "description": "Eye-catching banner design for social media and web",
+      "imagePath": "/projects/1.jpeg",
+      "category": "banners",
+      "width": 2560,
+      "height": 720,
+      "createdAt": "2026-02-11",
+      "tags": [
+        "banner",
+        "header",
+        "social-media",
+        "web",
+        "design"
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Website Hero Banner",
+      "description": "Eye-catching banner design for social media and web",
+      "imagePath": "/projects/2.jpeg",
+      "category": "banners",
+      "width": 2560,
+      "height": 720,
+      "createdAt": "2026-02-12",
+      "tags": [
+        "banner",
+        "header",
+        "social-media",
+        "web",
+        "design"
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Twitter Header Banner",
+      "description": "Eye-catching banner design for social media and web",
+      "imagePath": "/projects/3.jpeg",
+      "category": "banners",
+      "width": 2560,
+      "height": 720,
+      "createdAt": "2026-02-13",
+      "tags": [
+        "banner",
+        "header",
+        "social-media",
+        "web",
+        "design"
+      ]
+    },
+    {
+      "id": "project-4",
+      "title": "Educational Content Thumbnail",
+      "description": "Professional YouTube thumbnail with high CTR potential",
+      "imagePath": "/projects/4.jpeg",
+      "category": "thumbnails",
+      "width": 1280,
+      "height": 720,
+      "createdAt": "2026-02-14",
+      "tags": [
+        "youtube",
+        "thumbnail",
+        "video",
+        "design",
+        "ctr"
+      ]
+    },
+    {
+      "id": "project-5",
+      "title": "Music Video Thumbnail",
+      "description": "Professional YouTube thumbnail with high CTR potential",
+      "imagePath": "/projects/5.jpeg",
+      "category": "thumbnails",
+      "width": 1280,
+      "height": 720,
+      "createdAt": "2026-02-15",
+      "tags": [
+        "youtube",
+        "thumbnail",
+        "video",
+        "design",
+        "ctr"
+      ]
+    },
+    {
+      "id": "project-6",
+      "title": "Fitness Content Thumbnail",
+      "description": "Professional YouTube thumbnail with high CTR potential",
+      "imagePath": "/projects/6.jpeg",
+      "category": "thumbnails",
+      "width": 1280,
+      "height": 720,
+      "createdAt": "2026-02-16",
+      "tags": [
+        "youtube",
+        "thumbnail",
+        "video",
+        "design",
+        "ctr"
+      ]
+    },
+    {
+      "id": "project-7",
+      "title": "Cooking Show Thumbnail",
+      "description": "Professional YouTube thumbnail with high CTR potential",
+      "imagePath": "/projects/7.jpeg",
+      "category": "thumbnails",
+      "width": 1280,
+      "height": 720,
+      "createdAt": "2026-02-17",
+      "tags": [
+        "youtube",
+        "thumbnail",
+        "video",
+        "design",
+        "ctr"
+      ]
+    },
+    {
+      "id": "project-8",
+      "title": "Travel Vlog Thumbnail",
+      "description": "Professional YouTube thumbnail with high CTR potential",
+      "imagePath": "/projects/8.jpeg",
+      "category": "thumbnails",
+      "width": 1280,
+      "height": 720,
+      "createdAt": "2026-02-18",
+      "tags": [
+        "youtube",
+        "thumbnail",
+        "video",
+        "design",
+        "ctr"
+      ]
+    },
+    {
+      "id": "project-9",
+      "title": "YouTube Gaming Thumbnail",
+      "description": "Professional YouTube thumbnail with high CTR potential",
+      "imagePath": "/projects/9.jpeg",
+      "category": "thumbnails",
+      "width": 1280,
+      "height": 720,
+      "createdAt": "2026-02-19",
+      "tags": [
+        "youtube",
+        "thumbnail",
+        "video",
+        "design",
+        "ctr"
+      ]
+    },
+    {
+      "id": "project-10",
+      "title": "Twitter Header Design",
+      "description": "Engaging social media post design for maximum reach",
+      "imagePath": "/projects/10.jpeg",
+      "category": "posts",
+      "width": 1080,
+      "height": 1080,
+      "createdAt": "2026-02-20",
+      "tags": [
+        "social-media",
+        "post",
+        "instagram",
+        "facebook",
+        "design"
+      ]
+    },
+    {
+      "id": "project-11",
+      "title": "Instagram Post Design",
+      "description": "Engaging social media post design for maximum reach",
+      "imagePath": "/projects/11.jpeg",
+      "category": "posts",
+      "width": 1080,
+      "height": 1080,
+      "createdAt": "2026-02-21",
+      "tags": [
+        "social-media",
+        "post",
+        "instagram",
+        "facebook",
+        "design"
+      ]
+    },
+    {
+      "id": "project-12",
+      "title": "Facebook Ad Creative",
+      "description": "Engaging social media post design for maximum reach",
+      "imagePath": "/projects/12.jpeg",
+      "category": "posts",
+      "width": 1080,
+      "height": 1080,
+      "createdAt": "2026-02-22",
+      "tags": [
+        "social-media",
+        "post",
+        "instagram",
+        "facebook",
+        "design"
+      ]
+    }
+  ]
+}
