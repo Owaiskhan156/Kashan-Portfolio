@@ -87,7 +87,7 @@ export default function Footer() {
               <li className="flex items-start space-x-3">
                 <Mail className="w-5 h-5 text-royal-blue flex-shrink-0 mt-0.5" />
                 <a href="mailto:contact@muhammadkashan.com" className="text-text-secondary hover:text-royal-blue transition-colors">
-                  contact@kashanshayed@gmail.com
+              kashanshayed@gmail.com
                 </a>
               </li>
               <li className="flex items-start space-x-3">

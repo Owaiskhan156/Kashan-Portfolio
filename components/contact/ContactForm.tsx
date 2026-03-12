@@ -136,11 +136,11 @@ export function ContactForm() {
       <div className="text-center pt-4 border-t border-border-light">
         <p className="text-sm text-text-muted mb-3">Or reach out directly via email:</p>
         <a
-          href="mailto:contact@muhammadkashan.com"
+          href="mailto:kashanshayed@gmail.com"
           className="inline-flex items-center text-royal-blue hover:text-royal-blue-dark font-medium"
         >
           <Mail className="w-4 h-4 mr-2" />
-          contact@muhammadkashan.com
+      kashanshayed@gmail.com
         </a>
       </div>
     </form>

@@ -10,7 +10,7 @@ export const services: Service[] = [
     name: 'Thumbnail Design',
     description: 'Eye-catching YouTube thumbnails that boost click-through rates and grow your channel with professional designs.',
     icon: 'image',
-    whatsappMessage: "Hi Muhammad, I'm interested in your YouTube thumbnail design services. Can you share more details?",
+    whatsappMessage: "Hi Kashan, I'm interested in your YouTube thumbnail design services. Can you share more details?",
     isHighlighted: true,
     order: 1,
   },

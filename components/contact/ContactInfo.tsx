@@ -19,10 +19,8 @@ export function ContactInfo() {
   };
 
   const socialLinks = [
-    { name: 'YouTube', href: 'https://youtube.com/@yourchannel', icon: Youtube },
-    { name: 'Instagram', href: 'https://instagram.com/yourprofile', icon: Instagram },
-    { name: 'Portfolio', href: 'https://behance.net/yourprofile', icon: Palette },
-    { name: 'LinkedIn', href: 'https://linkedin.com/in/yourprofile', icon: Linkedin },
+    { name: 'Instagram', href: 'https://www.instagram.com/muhammad_kashan_/', icon: Instagram },
+    { name: 'LinkedIn', href: 'https://www.linkedin.com/in/muhammad-kashan-192823357/', icon: Linkedin },
   ];
 
   return (
@@ -34,7 +32,7 @@ export function ContactInfo() {
         <div className="space-y-4">
           {/* Email */}
           <a
-            href="mailto:contact@muhammadkashan.com"
+            href="mailto:kashanshayed@gmail.com"
             className="flex items-start space-x-3 group"
           >
             <div className="p-2 bg-royal-blue/10 rounded-lg group-hover:bg-royal-blue/20 transition-colors">
@@ -43,7 +41,7 @@ export function ContactInfo() {
             <div>
               <div className="text-sm font-medium text-text-primary">Email</div>
               <div className="text-text-secondary group-hover:text-royal-blue transition-colors">
-                contact@muhammadkashan.com
+          kashanshayed@gmail.com
               </div>
             </div>
           </a>

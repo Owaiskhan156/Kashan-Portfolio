@@ -36,7 +36,7 @@ export default function ServicesPage() {
             <ServiceCard
               key={service.id}
               service={service}
-              phoneNumber={process.env.WHATSAPP_PHONE_NUMBER || '923001234567'}
+              phoneNumber={process.env.WHATSAPP_PHONE_NUMBER || '+92 337 6282557'}
             />
           ))}
         </div>

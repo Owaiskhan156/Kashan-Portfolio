@@ -15,7 +15,7 @@ export default function AboutPage() {
   const toolsByCategory = getToolsByCategory();
 
   const handleContactClick = () => {
-    const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_PHONE_NUMBER || '923001234567';
+    const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_PHONE_NUMBER || '+923376282557';
     const message = "Hi Muhammad, I'd like to discuss a design project.";
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank', 'noopener,noreferrer');

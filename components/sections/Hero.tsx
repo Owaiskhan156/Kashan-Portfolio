@@ -11,8 +11,8 @@ import { cn } from '@/lib/utils/cn';
  */
 export default function Hero() {
   const handleWhatsAppClick = () => {
-    const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_PHONE_NUMBER || '923001234567';
-    const message = "Hi Muhammad, I'm interested in your YouTube thumbnail design services. Can you share more details?";
+    const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_PHONE_NUMBER || '+923376282557';
+    const message = "Hi Kashan, I'm interested in your YouTube thumbnail design services. Can you share more details?";
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank', 'noopener,noreferrer');
   };
