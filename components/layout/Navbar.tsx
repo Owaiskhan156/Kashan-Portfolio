@@ -85,7 +85,7 @@ export default function Navbar() {
               <Button
                 variant="primary"
                 size="md"
-                onClick={() => window.open('https://wa.me/923001234567', '_blank')}
+                onClick={() => window.open('https://wa.me/923376282557', '_blank')}
               >
                 Hire Me
               </Button>

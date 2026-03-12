@@ -5,24 +5,15 @@ import { Mail, Phone, MapPin, Youtube, Instagram, Linkedin, Palette } from 'luci
 import { cn } from '@/lib/utils/cn';
 
 const socialLinks = [
-  {
-    name: 'YouTube',
-    href: 'https://youtube.com/@yourchannel',
-    icon: Youtube,
-  },
+  
   {
     name: 'Instagram',
-    href: 'https://instagram.com/yourprofile',
+    href: 'https://www.instagram.com/muhammad_kashan_/',
     icon: Instagram,
   },
   {
-    name: 'Portfolio',
-    href: 'https://behance.net/yourprofile',
-    icon: Palette,
-  },
-  {
     name: 'LinkedIn',
-    href: 'https://linkedin.com/in/yourprofile',
+    href: 'https://www.linkedin.com/in/muhammad-kashan-192823357/',
     icon: Linkedin,
   },
 ];
@@ -96,7 +87,7 @@ export default function Footer() {
               <li className="flex items-start space-x-3">
                 <Mail className="w-5 h-5 text-royal-blue flex-shrink-0 mt-0.5" />
                 <a href="mailto:contact@muhammadkashan.com" className="text-text-secondary hover:text-royal-blue transition-colors">
-                  contact@muhammadkashan.com
+                  contact@kashanshayed@gmail.com
                 </a>
               </li>
               <li className="flex items-start space-x-3">
